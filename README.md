@@ -126,6 +126,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/AkshitLekhwar/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/AkshitLekhwar/DSA/tree/master/0389-find-the-difference) |
 | [0541-reverse-string-ii](https://github.com/AkshitLekhwar/DSA/tree/master/0541-reverse-string-ii) |
+| [1108-defanging-an-ip-address](https://github.com/AkshitLekhwar/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AkshitLekhwar/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AkshitLekhwar/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AkshitLekhwar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
