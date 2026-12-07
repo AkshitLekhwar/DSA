@@ -163,6 +163,7 @@
 | [0067-add-binary](https://github.com/AkshitLekhwar/DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/AkshitLekhwar/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/AkshitLekhwar/DSA/tree/master/0070-climbing-stairs) |
+| [0263-ugly-number](https://github.com/AkshitLekhwar/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/AkshitLekhwar/DSA/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AkshitLekhwar/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/AkshitLekhwar/DSA/tree/master/0877-stone-game) |
