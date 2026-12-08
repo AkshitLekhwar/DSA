@@ -42,6 +42,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/AkshitLekhwar/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/AkshitLekhwar/DSA/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/AkshitLekhwar/DSA/tree/master/0877-stone-game) |
+| [1051-height-checker](https://github.com/AkshitLekhwar/DSA/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AkshitLekhwar/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshitLekhwar/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -70,6 +71,7 @@
 | [0389-find-the-difference](https://github.com/AkshitLekhwar/DSA/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/AkshitLekhwar/DSA/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AkshitLekhwar/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [1051-height-checker](https://github.com/AkshitLekhwar/DSA/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshitLekhwar/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1471-the-k-strongest-values-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1471-the-k-strongest-values-in-an-array) |
@@ -358,4 +360,12 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/AkshitLekhwar/DSA/tree/master/0164-maximum-gap) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/AkshitLekhwar/DSA/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/AkshitLekhwar/DSA/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
