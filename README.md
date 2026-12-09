@@ -18,6 +18,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/AkshitLekhwar/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0203-remove-linked-list-elements](https://github.com/AkshitLekhwar/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/AkshitLekhwar/DSA/tree/master/0206-reverse-linked-list) |
+| [0342-power-of-four](https://github.com/AkshitLekhwar/DSA/tree/master/0342-power-of-four) |
 ## Array
 |  |
 | ------- |
@@ -167,6 +168,7 @@
 | [0070-climbing-stairs](https://github.com/AkshitLekhwar/DSA/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/AkshitLekhwar/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/AkshitLekhwar/DSA/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/AkshitLekhwar/DSA/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AkshitLekhwar/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/AkshitLekhwar/DSA/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AkshitLekhwar/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -208,6 +210,7 @@
 | [0067-add-binary](https://github.com/AkshitLekhwar/DSA/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/AkshitLekhwar/DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/AkshitLekhwar/DSA/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/AkshitLekhwar/DSA/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/AkshitLekhwar/DSA/tree/master/0389-find-the-difference) |
 ## String Matching
 |  |
