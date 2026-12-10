@@ -58,6 +58,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AkshitLekhwar/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/AkshitLekhwar/DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AkshitLekhwar/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2974-minimum-number-game](https://github.com/AkshitLekhwar/DSA/tree/master/2974-minimum-number-game) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/AkshitLekhwar/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkshitLekhwar/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3912-valid-elements-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/3912-valid-elements-in-an-array) |
@@ -77,6 +78,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1471-the-k-strongest-values-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/AkshitLekhwar/DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [2974-minimum-number-game](https://github.com/AkshitLekhwar/DSA/tree/master/2974-minimum-number-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -242,6 +244,7 @@
 | [0067-add-binary](https://github.com/AkshitLekhwar/DSA/tree/master/0067-add-binary) |
 | [1920-build-array-from-permutation](https://github.com/AkshitLekhwar/DSA/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AkshitLekhwar/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2974-minimum-number-game](https://github.com/AkshitLekhwar/DSA/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/AkshitLekhwar/DSA/tree/master/3360-stone-removal-game) |
 ## Greedy
 |  |
@@ -331,6 +334,7 @@
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AkshitLekhwar/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2974-minimum-number-game](https://github.com/AkshitLekhwar/DSA/tree/master/2974-minimum-number-game) |
 ## Binary Search Tree
 |  |
 | ------- |
