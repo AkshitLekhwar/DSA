@@ -52,6 +52,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1471-the-k-strongest-values-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/AkshitLekhwar/DSA/tree/master/1512-number-of-good-pairs) |
+| [1539-kth-missing-positive-number](https://github.com/AkshitLekhwar/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/AkshitLekhwar/DSA/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/AkshitLekhwar/DSA/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -131,6 +132,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AkshitLekhwar/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0704-binary-search](https://github.com/AkshitLekhwar/DSA/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AkshitLekhwar/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1539-kth-missing-positive-number](https://github.com/AkshitLekhwar/DSA/tree/master/1539-kth-missing-positive-number) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/AkshitLekhwar/DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## String
 |  |
