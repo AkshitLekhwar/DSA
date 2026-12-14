@@ -150,6 +150,7 @@
 | [0541-reverse-string-ii](https://github.com/AkshitLekhwar/DSA/tree/master/0541-reverse-string-ii) |
 | [1108-defanging-an-ip-address](https://github.com/AkshitLekhwar/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AkshitLekhwar/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1844-replace-all-digits-with-characters](https://github.com/AkshitLekhwar/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AkshitLekhwar/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AkshitLekhwar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkshitLekhwar/DSA/tree/master/3884-first-matching-character-from-both-ends) |
