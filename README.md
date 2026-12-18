@@ -53,6 +53,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1471-the-k-strongest-values-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/AkshitLekhwar/DSA/tree/master/1512-number-of-good-pairs) |
+| [1534-count-good-triplets](https://github.com/AkshitLekhwar/DSA/tree/master/1534-count-good-triplets) |
 | [1539-kth-missing-positive-number](https://github.com/AkshitLekhwar/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/AkshitLekhwar/DSA/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/AkshitLekhwar/DSA/tree/master/1748-sum-of-unique-elements) |
@@ -395,4 +396,8 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/AkshitLekhwar/DSA/tree/master/1051-height-checker) |
+## Enumeration
+|  |
+| ------- |
+| [1534-count-good-triplets](https://github.com/AkshitLekhwar/DSA/tree/master/1534-count-good-triplets) |
 <!---LeetCode Topics End-->
