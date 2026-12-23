@@ -295,6 +295,7 @@
 | [0404-sum-of-left-leaves](https://github.com/AkshitLekhwar/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/AkshitLekhwar/DSA/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AkshitLekhwar/DSA/tree/master/0700-search-in-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/AkshitLekhwar/DSA/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -311,6 +312,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AkshitLekhwar/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0404-sum-of-left-leaves](https://github.com/AkshitLekhwar/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/AkshitLekhwar/DSA/tree/master/0617-merge-two-binary-trees) |
+| [0938-range-sum-of-bst](https://github.com/AkshitLekhwar/DSA/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -328,6 +330,7 @@
 | [0404-sum-of-left-leaves](https://github.com/AkshitLekhwar/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/AkshitLekhwar/DSA/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AkshitLekhwar/DSA/tree/master/0700-search-in-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/AkshitLekhwar/DSA/tree/master/0938-range-sum-of-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -373,6 +376,7 @@
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AkshitLekhwar/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AkshitLekhwar/DSA/tree/master/0700-search-in-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/AkshitLekhwar/DSA/tree/master/0938-range-sum-of-bst) |
 ## Binary Indexed Tree
 |  |
 | ------- |
