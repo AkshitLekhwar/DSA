@@ -164,6 +164,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AkshitLekhwar/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AkshitLekhwar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkshitLekhwar/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AkshitLekhwar/DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -205,6 +206,7 @@
 | [3360-stone-removal-game](https://github.com/AkshitLekhwar/DSA/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkshitLekhwar/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/AkshitLekhwar/DSA/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/AkshitLekhwar/DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -277,6 +279,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AkshitLekhwar/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2974-minimum-number-game](https://github.com/AkshitLekhwar/DSA/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/AkshitLekhwar/DSA/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/AkshitLekhwar/DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
