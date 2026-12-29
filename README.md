@@ -69,6 +69,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/AkshitLekhwar/DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AkshitLekhwar/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3912-valid-elements-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/3912-valid-elements-in-an-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AkshitLekhwar/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -433,4 +434,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/AkshitLekhwar/DSA/tree/master/0319-bulb-switcher) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AkshitLekhwar/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
