@@ -445,4 +445,8 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/AkshitLekhwar/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/AkshitLekhwar/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
