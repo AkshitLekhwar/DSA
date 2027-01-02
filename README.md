@@ -106,6 +106,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/AkshitLekhwar/DSA/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/AkshitLekhwar/DSA/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AkshitLekhwar/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AkshitLekhwar/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AkshitLekhwar/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AkshitLekhwar/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -167,6 +168,7 @@
 | [0541-reverse-string-ii](https://github.com/AkshitLekhwar/DSA/tree/master/0541-reverse-string-ii) |
 | [0551-student-attendance-record-i](https://github.com/AkshitLekhwar/DSA/tree/master/0551-student-attendance-record-i) |
 | [1108-defanging-an-ip-address](https://github.com/AkshitLekhwar/DSA/tree/master/1108-defanging-an-ip-address) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AkshitLekhwar/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/AkshitLekhwar/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/AkshitLekhwar/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkshitLekhwar/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
